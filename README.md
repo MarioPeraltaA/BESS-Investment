@@ -532,47 +532,47 @@ where `g = savings_growth_rate`.
 
 Year-1 O&M:
 
-$$
+```math
 O_1=CAPEX\times r_{O\&M}
-$$
+```
 
 For $t\ge2$:
 
-$$
+```math
 O_t
 =
 O_1(1+0.0207)(1+0.03)^{t-2}
-$$
+```
 
 Annual straight-line depreciation:
 
-$$
+```math
 D=\frac{CAPEX}{15}
-$$
+```
 
 Depreciation is applied through `depr_years`, then set to zero.
 
 Operating income and tax:
 
-$$
+```math
 EBIT_t=S_t-O_t-D_t
-$$
+```
 
-$$
+```math
 Tax_t=\max(EBIT_t,0)\times\tau
-$$
+```
 
 The script does not recognize tax benefits from negative EBIT or carry losses forward.
 
 Cash flows are:
 
-$$
+```math
 CF^{pre}_t=S_t-O_t
-$$
+```
 
-$$
+```math
 CF^{after}_t=EBIT_t-Tax_t+D_t
-$$
+```
 
 Year 0 is the negative initial CAPEX for both series.
 
