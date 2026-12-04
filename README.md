@@ -286,20 +286,20 @@ For each interval $t$, with $\Delta t=0.25$ hours:
 
 **Grid balance**
 
-$$
+```math
 P^{grid}_t
 =
 P^{load}_t+P^{ch}_t-P^{dis}_t
-$$
+```
 
 **Stored-energy balance**
 
-$$
+```math
 E_{t+1}
 =
 E_t+\eta_{ch}P^{ch}_t\Delta t
 -\frac{P^{dis}_t\Delta t}{\eta_{dis}}
-$$
+```
 
 **Energy bounds**
 
