@@ -229,14 +229,14 @@ Peak values are in MW. Missing entries default to zero.
 
 The billed peak for each represented month and window is:
 
-\[
+```math
 P^{bill}_{m,w}
 =
 \max\left(
 P^{historical}_{m,w},
 \max_{t\in(m,w)}P^{grid}_t
 \right)
-\]
+```
 
 Historical peaks act as fixed lower bounds and cannot be reduced by subsequent battery operation.
 
